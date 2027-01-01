@@ -2,7 +2,7 @@
 
 A Minecraft mod with a strict teacher. She says what you do in Arabic while you play, then quizzes you on it. Right answers help you, wrong ones bring trouble.
 
-**[Website](https://learn-arabic-or-suffer.pages.dev/)** · **[Download](https://github.com/KyuWa/learn-arabic-or-suffer/releases/latest)** · Discord: **kyowa**
+**[Website](https://learnarabicorsuffer.com/)** · **[Download](https://github.com/KyuWa/learn-arabic-or-suffer/releases/latest)** · Discord: **kyowa**
 
 ![The game with an Arabic sentence and the teacher](docs/game.png)
 
@@ -35,7 +35,7 @@ Don't use it together with Learn or Die: both use the same keys.
 | Right Shift (hold) | Show the pronunciation |
 
 ## Answer out loud (optional, Windows)
-The voice helper is a separate program. Get it from the [website](https://learn-arabic-or-suffer.pages.dev/#voice), start it before you play and keep its window open. It needs Python 3.10 to 3.13 and downloads about 640 MB the first time. Your voice never leaves your computer. Its source is in [`voice-helper`](voice-helper).
+The voice helper is a separate program. Get it from the [website](https://learnarabicorsuffer.com/#voice), start it before you play and keep its window open. It needs Python 3.10 to 3.13 and downloads about 640 MB the first time. Your voice never leaves your computer. Its source is in [`voice-helper`](voice-helper).
 
 ## Build
 With Java 21 or newer and Gradle 9.2: `gradle build`. The file appears in `build/libs`.
