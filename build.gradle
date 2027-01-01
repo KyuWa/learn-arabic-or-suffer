@@ -1,25 +1,17 @@
 plugins { id 'fabric-loom' version '1.14-SNAPSHOT' }
+
 version = '1.0.0+mc1.21.1'
 group = 'me.fennec'
 base { archivesName = 'learn-arabic-or-suffer' }
-sourceSets { smoke { compileClasspath += main.compileClasspath + main.output; runtimeClasspath += main.runtimeClasspath + main.output } }
-loom {
-    mods { ustadh { sourceSet sourceSets.main }; ustadh_smoke { sourceSet sourceSets.smoke } }
-    runs { smokeHost { client(); source sourceSets.smoke; runDir 'run-host'; vmArg '-Dsmoke.host=true'; programArgs '--username', 'Host'; ideConfigGenerated false }
-           smokeGuest { client(); source sourceSets.smoke; runDir 'run-guest'; vmArg '-Dsmoke.guest=true'; programArgs '--username', 'Guest'; ideConfigGenerated false }
-           smokeNew { client(); source sourceSets.smoke; runDir 'run-smoke-new'; vmArg '-Dsmoke.new=true'; vmArg '-Dustadh.voice.port=17699'; ideConfigGenerated false }
-           smoke { client(); source sourceSets.smoke; runDir 'run-smoke'; ideConfigGenerated false } }
-}
-dependencies {
 
+loom { mods { ustadh { sourceSet sourceSets.main } } }
+
+dependencies {
     minecraft 'com.mojang:minecraft:1.21.1'
     mappings loom.officialMojangMappings()
     modImplementation 'net.fabricmc:fabric-loader:0.20.1'
     modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1'
 }
+
 processResources { inputs.property 'version', project.version; filesMatching('fabric.mod.json') { expand version: project.version } }
 tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }
-
-// the self-playing test as a normal mod file, to try the finished jar in the real game
-tasks.register('smokeJar', Jar) { from sourceSets.smoke.output; archiveClassifier = 'smoke-dev'; destinationDirectory = layout.buildDirectory.dir('devlibs') }
-tasks.register('remapSmokeJar', net.fabricmc.loom.task.RemapJarTask) { dependsOn smokeJar; inputFile = smokeJar.archiveFile; archiveClassifier = 'smoke'; destinationDirectory = layout.buildDirectory.dir('smoke'); addNestedDependencies = false }
