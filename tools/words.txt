@@ -1,0 +1,252 @@
+# key | arabic (+ = possessive compound, space = adjective) | english | ids (globs allowed) | flags: f feminine, p plural
+[soil] dig place pickup hold drop
+dirt|تُرَاب|dirt|dirt,coarse_dirt,rooted_dirt,dirt_path,farmland,podzol,mycelium
+grass_block|كُتْلَة+عُشْب|a grass block|grass_block
+sand|رَمْل|sand|sand,suspicious_sand
+red_sand|رَمْل أَحْمَر|red sand|red_sand
+gravel|حَصًى|gravel|gravel,suspicious_gravel
+clay|طِين|clay|clay,clay_ball
+mud|وَحْل|mud|mud,packed_mud,muddy_mangrove_roots
+snow|ثَلْج|snow|snow,snow_block,powder_snow
+soul_sand|رَمْل+أَرْوَاح|soul sand|soul_sand,soul_soil
+[log] chop place pickup hold drop
+oak_log|خَشَب+بَلُّوط|oak wood|oak_log,oak_wood,stripped_oak_log,stripped_oak_wood
+birch_log|خَشَب+بَتُولَا|birch wood|birch_log,birch_wood,stripped_birch_log,stripped_birch_wood
+cherry_log|خَشَب+كَرَز|cherry wood|cherry_log,cherry_wood,stripped_cherry_log,stripped_cherry_wood
+log|خَشَب|wood|*_log,*_wood,*_stem,*_hyphae
+bamboo|خَيْزُرَان|bamboo|bamboo,bamboo_block,stripped_bamboo_block,bamboo_sapling
+[block] mine place pickup hold drop
+stone|حَجَر|stone|stone,smooth_stone,infested_stone,andesite,diorite,granite,tuff,calcite,dripstone_block,polished_*
+cobblestone|حَجَر مَكْسُور|cobblestone|cobblestone,mossy_cobblestone,cobbled_deepslate,infested_cobblestone
+deepslate|حَجَر عَمِيق|deepslate|deepslate,infested_deepslate
+sandstone|حَجَر+رَمْل|sandstone|*sandstone
+bricks|طُوب|bricks|bricks,*_bricks,brick,nether_brick,*_tiles
+coal_ore|خَام+فَحْم|coal ore|coal_ore,deepslate_coal_ore
+iron_ore|خَام+حَدِيد|iron ore|iron_ore,deepslate_iron_ore
+copper_ore|خَام+نُحَاس|copper ore|copper_ore,deepslate_copper_ore
+gold_ore|خَام+ذَهَب|gold ore|gold_ore,deepslate_gold_ore,nether_gold_ore
+diamond_ore|خَام+مَاس|diamond ore|diamond_ore,deepslate_diamond_ore
+emerald_ore|خَام+زُمُرُّد|emerald ore|emerald_ore,deepslate_emerald_ore
+redstone_ore|خَام+حَجَر أَحْمَر|redstone ore|redstone_ore,deepslate_redstone_ore
+iron_block|كُتْلَة+حَدِيد|a block of iron|iron_block,raw_iron_block
+gold_block|كُتْلَة+ذَهَب|a block of gold|gold_block,raw_gold_block
+diamond_block|كُتْلَة+مَاس|a block of diamond|diamond_block
+coal_block|كُتْلَة+فَحْم|a block of coal|coal_block
+copper_block|كُتْلَة+نُحَاس|a block of copper|copper_block,raw_copper_block,*cut_copper,waxed_*,exposed_*,weathered_*,oxidized_*
+obsidian|سَبَج|obsidian|obsidian,crying_obsidian
+ice|جَلِيد|ice|ice,packed_ice,blue_ice,frosted_ice
+glass|زُجَاج|glass|glass,glass_pane,*_stained_glass,*_stained_glass_pane,tinted_glass
+planks|أَلْوَاح+خَشَب|wooden planks|*_planks|fp
+leaves|أَوْرَاق+شَجَر|tree leaves|*_leaves|fp
+stairs|دَرَج|stairs|*_stairs
+slab|بَلَاطَة|a slab|*_slab
+wall|جِدَار|a wall|*_wall
+fence|سِيَاج|a fence|*_fence,iron_bars
+ladder|سُلَّم|a ladder|ladder,scaffolding
+torch|شُعْلَة|a torch|torch,wall_torch,soul_torch,soul_wall_torch,redstone_torch,redstone_wall_torch
+lantern|فَانُوس|a lantern|lantern,soul_lantern,sea_lantern
+candle|شَمْعَة|a candle|candle,*_candle
+carpet|سَجَّادَة|a carpet|*_carpet
+bookshelf|رَفّ+كُتُب|a bookshelf|bookshelf,chiseled_bookshelf
+flower_pot|أَصِيص|a flower pot|flower_pot,potted_*,decorated_pot
+cobweb|شَبَكَة+عَنْكَبُوت|a cobweb|cobweb
+sponge|إِسْفَنْج|sponge|sponge,wet_sponge
+terracotta|فَخَّار|terracotta|terracotta,*_terracotta
+concrete|خَرَسَانَة|concrete|*_concrete,*_concrete_powder
+glowstone|حَجَر مُضِيء|glowstone|glowstone,shroomlight,*_froglight
+netherrack|حَجَر+جَحِيم|netherrack|netherrack,magma_block,basalt,smooth_basalt,blackstone,gilded_blackstone
+end_stone|حَجَر+نِهَايَة|end stone|end_stone
+rail|سِكَّة|a rail|rail,powered_rail,detector_rail,activator_rail
+tnt|دِينَامِيت|dynamite|tnt
+banner|رَايَة|a banner|*_banner
+sign|لَافِتَة|a sign|*_sign
+lever|ذِرَاع|a lever|lever|f
+button|زِرّ|a button|*_button
+pressure_plate|لَوْحَة+ضَغْط|a pressure plate|*_pressure_plate
+skull|جُمْجُمَة|a skull|*_skull,*_head
+coral|مَرْجَان|coral|*_coral,*_coral_block,*_coral_fan
+moss|طُحْلُب|moss|moss_block
+spawner|قَفَص+وُحُوش|a monster cage|spawner,trial_spawner
+white_wool|صُوف أَبْيَض|white wool|white_wool
+black_wool|صُوف أَسْوَد|black wool|black_wool
+red_wool|صُوف أَحْمَر|red wool|red_wool
+blue_wool|صُوف أَزْرَق|blue wool|blue_wool,light_blue_wool,cyan_wool
+green_wool|صُوف أَخْضَر|green wool|green_wool,lime_wool
+yellow_wool|صُوف أَصْفَر|yellow wool|yellow_wool
+orange_wool|صُوف بُرْتُقَالِيّ|orange wool|orange_wool
+pink_wool|صُوف وَرْدِيّ|pink wool|pink_wool,magenta_wool
+purple_wool|صُوف بَنَفْسَجِيّ|purple wool|purple_wool
+brown_wool|صُوف بُنِّيّ|brown wool|brown_wool
+gray_wool|صُوف رَمَادِيّ|gray wool|gray_wool,light_gray_wool
+bedrock|صَخْر|bedrock|bedrock
+piston|مِكْبَس|a piston|piston,sticky_piston
+hopper|قِمْع|a funnel|hopper
+[furniture] mine place pickup hold drop use craft
+crafting_table|طَاوِلَة+صِنَاعَة|a crafting table|crafting_table
+furnace|فُرْن|a furnace|furnace,blast_furnace,smoker
+anvil|سِنْدَان|an anvil|anvil,chipped_anvil,damaged_anvil
+enchanting_table|طَاوِلَة+سِحْر|an enchanting table|enchanting_table
+bed|سَرِير|a bed|*_bed
+campfire|نَار+مُخَيَّم|a campfire|campfire,soul_campfire|f
+cauldron|قِدْر|a cauldron|cauldron,*_cauldron|f
+jukebox|صُنْدُوق+مُوسِيقَى|a music box|jukebox,note_block
+bell|جَرَس|a bell|bell
+loom|نَوْل|a loom|loom
+[container] mine place pickup hold drop open craft
+chest|صُنْدُوق|a chest|chest,trapped_chest,ender_chest,*shulker_box
+barrel|بِرْمِيل|a barrel|barrel
+door|بَاب|a door|*_door
+trapdoor|بَاب أَرْضِيّ|a trapdoor|*_trapdoor
+fence_gate|بَوَّابَة|a gate|*_fence_gate
+[plant] pick plant pickup hold drop
+flower|زَهْرَة|a flower|dandelion,poppy,cornflower,allium,azure_bluet,oxeye_daisy,blue_orchid,*_tulip,wither_rose,lily_of_the_valley,torchflower,peony,lilac
+rose_bush|وَرْد|roses|rose_bush
+sunflower|زَهْرَة+شَمْس|a sunflower|sunflower
+sapling|شَتْلَة|a sapling|*_sapling,mangrove_propagule,azalea,flowering_azalea
+wheat|قَمْح|wheat|wheat,hay_block
+seeds|بُذُور|seeds|wheat_seeds,melon_seeds,pumpkin_seeds,beetroot_seeds,torchflower_seeds|fp
+cactus|صَبَّار|cactus|cactus
+sugar_cane|قَصَب+سُكَّر|sugar cane|sugar_cane
+mushroom|فُطْر|a mushroom|brown_mushroom,red_mushroom,*_fungus
+short_grass|عُشْب|grass|short_grass,tall_grass,grass
+fern|سَرْخَس|fern|fern,large_fern
+vine|كَرْمَة|a vine|vine,cave_vines,cave_vines_plant,twisting_vines,weeping_vines
+pumpkin|يَقْطِين|pumpkin|pumpkin,carved_pumpkin,jack_o_lantern
+cocoa|كَاكَاو|cocoa|cocoa,cocoa_beans
+seaweed|عُشْب+بَحْر|seaweed|seagrass,tall_seagrass,kelp,kelp_plant,dried_kelp,dried_kelp_block
+[item] pickup hold drop
+coal|فَحْم|coal|coal,charcoal
+raw_iron|حَدِيد خَامّ|raw iron|raw_iron
+raw_copper|نُحَاس خَامّ|raw copper|raw_copper
+raw_gold|ذَهَب خَامّ|raw gold|raw_gold
+diamond|مَاسَة|a diamond|diamond
+emerald|زُمُرُّدَة|an emerald|emerald
+lapis|لَازَوَرْد|lapis lazuli|lapis_lazuli,lapis_ore,deepslate_lapis_ore,lapis_block
+redstone|حَجَر أَحْمَر|redstone|redstone,redstone_wire,redstone_block
+quartz|مَرْو|quartz|quartz,nether_quartz_ore,quartz_block
+amethyst|جَمَشْت|amethyst|amethyst_shard,amethyst_block,amethyst_cluster,budding_amethyst
+iron_ingot|سَبِيكَة+حَدِيد|an iron ingot|iron_ingot
+gold_ingot|سَبِيكَة+ذَهَب|a gold ingot|gold_ingot
+copper_ingot|سَبِيكَة+نُحَاس|a copper ingot|copper_ingot
+bone|عَظْم|bone|bone,bone_meal,bone_block
+string|خَيْط|string|string,tripwire
+feather|رِيشَة|a feather|feather
+leather|جِلْد|leather|leather,rabbit_hide
+gunpowder|بَارُود|gunpowder|gunpowder
+flint|صَوَّان|flint|flint
+egg|بَيْضَة|an egg|egg
+snowball|كُرَة+ثَلْج|a snowball|snowball
+slime_ball|كُرَة لَزِجَة|a slimeball|slime_ball
+ender_pearl|لُؤْلُؤَة|a pearl|ender_pearl
+ink|حِبْر|ink|ink_sac,glow_ink_sac
+honeycomb|شَمْع|wax|honeycomb
+dye|صِبْغَة|a dye|*_dye
+spider_eye|عَيْن+عَنْكَبُوت|a spider's eye|spider_eye,fermented_spider_eye|f
+seashell|صَدَفَة|a seashell|nautilus_shell
+music_disc|أُسْطُوَانَة|a record|music_disc_*
+key|مِفْتَاح|a key|trial_key,ominous_trial_key
+blaze_rod|قَضِيب+نَار|a fire rod|blaze_rod
+fire_charge|كُرَة+نَار|a fireball|fire_charge
+name_tag|بِطَاقَة|a tag|name_tag
+[crafted] pickup hold drop craft
+stick|عَصًا|a stick|stick|f
+paper|وَرَق|paper|paper
+book|كِتَاب|a book|book,writable_book,written_book,enchanted_book
+sugar|سُكَّر|sugar|sugar
+bucket|دَلْو|a bucket|bucket
+water_bucket|دَلْو+مَاء|a bucket of water|water_bucket
+lava_bucket|دَلْو+حُمَم|a bucket of lava|lava_bucket
+milk_bucket|دَلْو+حَلِيب|a bucket of milk|milk_bucket
+bowl|وِعَاء|a bowl|bowl
+glass_bottle|زُجَاجَة|a bottle|glass_bottle
+bow|قَوْس|a bow|bow,crossbow|f
+arrow|سَهْم|an arrow|arrow,spectral_arrow,tipped_arrow
+shield|تُرْس|a shield|shield
+fishing_rod|صِنَّارَة|a fishing rod|fishing_rod
+shears|مِقَصّ|shears|shears
+flint_and_steel|قَدَّاحَة|a lighter|flint_and_steel
+compass|بُوصَلَة|a compass|compass,recovery_compass
+clock|سَاعَة|a clock|clock
+map|خَرِيطَة|a map|map,filled_map
+spyglass|مِنْظَار|a spyglass|spyglass
+boat|قَارِب|a boat|*_boat,bamboo_raft
+minecart|عَرَبَة|a cart|minecart,*_minecart
+saddle|سَرْج|a saddle|saddle
+lead|حَبْل|a rope|lead,chain
+painting|لَوْحَة|a painting|painting
+item_frame|إِطَار|a frame|item_frame,glow_item_frame
+brush|فُرْشَاة|a brush|brush
+firework|سَهْم نَارِيّ|a firework|firework_rocket
+trident|رُمْح|a spear|trident
+totem|تَمِيمَة|an amulet|totem_of_undying
+elytra|أَجْنِحَة|wings|elytra|fp
+[food] pickup hold drop eat
+apple|تُفَّاحَة|an apple|apple
+golden_apple|تُفَّاحَة ذَهَبِيَّة|a golden apple|golden_apple,enchanted_golden_apple
+bread|خُبْز|bread|bread
+carrot|جَزَر|carrots|carrot,carrots,golden_carrot
+potato|بَطَاطِس|potatoes|potato,potatoes,poisonous_potato|f
+baked_potato|بَطَاطِس مَشْوِيَّة|baked potatoes|baked_potato|f
+beetroot|شَمَنْدَر|beetroot|beetroot,beetroots
+melon|بِطِّيخ|watermelon|melon,melon_slice,glistering_melon_slice
+berries|تُوت|berries|sweet_berries,glow_berries,sweet_berry_bush
+beef|لَحْم+بَقَر نَيِّئ|raw beef|beef
+steak|لَحْم+بَقَر مَشْوِيّ|grilled beef|cooked_beef
+mutton|لَحْم+خَرُوف نَيِّئ|raw mutton|mutton
+cooked_mutton|لَحْم+خَرُوف مَشْوِيّ|grilled mutton|cooked_mutton
+porkchop|لَحْم+خِنْزِير نَيِّئ|raw pork|porkchop
+cooked_porkchop|لَحْم+خِنْزِير مَشْوِيّ|grilled pork|cooked_porkchop
+chicken|دَجَاج نَيِّئ|raw chicken|chicken
+cooked_chicken|دَجَاج مَشْوِيّ|grilled chicken|cooked_chicken
+rabbit_meat|لَحْم+أَرْنَب|rabbit meat|rabbit,cooked_rabbit
+fish|سَمَك نَيِّئ|raw fish|cod,salmon,tropical_fish,pufferfish
+cooked_fish|سَمَك مَشْوِيّ|grilled fish|cooked_cod,cooked_salmon
+rotten_flesh|لَحْم فَاسِد|rotten meat|rotten_flesh
+cookie|بَسْكَوِيت|biscuits|cookie
+cake|كَعْكَة|a cake|cake
+pumpkin_pie|فَطِيرَة+يَقْطِين|a pumpkin pie|pumpkin_pie
+soup|حَسَاء|soup|mushroom_stew,beetroot_soup,rabbit_stew,suspicious_stew
+[drink] pickup hold drop drink
+honey|عَسَل|honey|honey_bottle,honey_block
+potion|جُرْعَة|a potion|potion,splash_potion,lingering_potion,ominous_bottle
+[mob] attack kill
+cow|بَقَرَة|a cow|cow,mooshroom
+pig|خِنْزِير|a pig|pig
+sheep|خَرُوف|a sheep|sheep
+hen|دَجَاجَة|a hen|chicken
+horse|حِصَان|a horse|horse,skeleton_horse,zombie_horse
+donkey|حِمَار|a donkey|donkey
+mule|بَغْل|a mule|mule
+camel|جَمَل|a camel|camel
+goat|مَاعِز|a goat|goat
+llama|لَامَا|a llama|llama,trader_llama|f
+rabbit|أَرْنَب|a rabbit|rabbit
+wolf|ذِئْب|a wolf|wolf
+cat|قِطَّة|a cat|cat,ocelot
+fox|ثَعْلَب|a fox|fox
+bear|دُبّ|a bear|polar_bear
+panda|بَانْدَا|a panda|panda
+parrot|بَبَّغَاء|a parrot|parrot
+bat|خُفَّاش|a bat|bat
+bee|نَحْلَة|a bee|bee
+frog|ضِفْدَع|a frog|frog,tadpole
+turtle|سُلَحْفَاة|a turtle|turtle
+armadillo|مُدَرَّع|an armadillo|armadillo
+squid|حَبَّار|a squid|squid,glow_squid
+dolphin|دُلْفِين|a dolphin|dolphin
+living_fish|سَمَكَة|a fish|cod,salmon,tropical_fish,pufferfish
+villager|قَرَوِيّ|a villager|villager
+trader|تَاجِر|a trader|wandering_trader
+golem|عِمْلَاق حَدِيدِيّ|an iron giant|iron_golem
+snowman|رَجُل+ثَلْج|a snowman|snow_golem
+zombie|زُومْبِي|a zombie|zombie,husk,drowned,zombie_villager,zombified_piglin,zoglin
+skeleton|هَيْكَل عَظْمِيّ|a skeleton|skeleton,stray,bogged,wither_skeleton
+creeper|كِرِيبَر|a creeper|creeper
+spider|عَنْكَبُوت|a spider|spider,cave_spider
+witch|سَاحِرَة|a witch|witch
+ghost|شَبَح|a ghost|ghast,phantom,vex,allay
+slime|هُلَام|slime|slime,magma_cube
+bandit|لِصّ|a bandit|pillager,vindicator,evoker,illusioner
+dragon|تِنِّين|a dragon|ender_dragon
+monster|وَحْش|a monster|enderman,endermite,silverfish,blaze,breeze,guardian,elder_guardian,hoglin,piglin,piglin_brute,ravager,shulker,strider,sniffer,warden,wither,giant
+player|لَاعِب|a player|player

@@ -1,0 +1,1 @@
+{ "required": true, "package": "me.fennec.ustadh.mixin", "compatibilityLevel": "JAVA_21", "client": ["ItemStackMixin", "LocalPlayerMixin", "DeathMixin", "GuiGraphicsMixin"], "injectors": { "defaultRequire": 1 } }

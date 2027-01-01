@@ -1,0 +1,1 @@
+{ "schemaVersion": 1, "id": "ustadh_smoke", "version": "1", "environment": "client", "entrypoints": { "client": ["me.fennec.ustadh.Smoke"] }, "depends": { "ustadh": "*" } }

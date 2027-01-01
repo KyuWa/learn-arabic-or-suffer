@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "ustadh",
+  "version": "${version}",
+  "name": "Learn Arabic or Suffer",
+  "description": "A strict teacher says what you do in spoken Arabic, then quizzes you. Right answers bring buffs, wrong ones bring trouble. Her voice is computer-generated with Supertonic 3 (Supertone, OpenRAIL-M).",
+  "license": "MIT",
+  "icon": "assets/ustadh/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.fennec.ustadh.Referee"
+    ],
+    "client": [
+      "me.fennec.ustadh.Ustadh"
+    ]
+  },
+  "mixins": [
+    "ustadh.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
