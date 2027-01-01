@@ -19,6 +19,8 @@ Don't use it together with Learn or Die: both use the same keys.
 - No questions while monsters are near or you are busy
 - Works in multiplayer
 
+![An exam result, 16 of 20 right](docs/exam.png)
+
 ## Keys
 | Key | |
 |---|---|
