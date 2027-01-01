@@ -31,7 +31,7 @@ final class Voice {
 
     static boolean ready() { return ready; }
     /** The helper is a separate program, not part of this mod: players get it here and start it themselves. */
-    static final String SITE = "https://learn-arabic-or-suffer.pages.dev/";
+    static final String SITE = "https://learnarabicorsuffer.com/";
     static String status() { return status; }
 
     private static HttpRequest.Builder request(String path) { return HttpRequest.newBuilder(URI.create("http://127.0.0.1:" + PORT + path)); }
